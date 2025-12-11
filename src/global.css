@@ -1,0 +1,28 @@
+@media (max-width: 900px) {
+  .hero-container {
+    grid-template-columns: 1fr; 
+    padding: 20px;
+  }
+
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .nav-links {
+    gap: 20px;
+  }
+
+  .blog-card {
+    width: 100%;
+    padding: 20px;
+  }
+
+  .timer {
+    gap: 15px;
+  }
+
+  .deal-section {
+    padding: 40px 20px;
+  }
+}

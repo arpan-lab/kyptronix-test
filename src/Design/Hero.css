@@ -1,0 +1,76 @@
+.hero-container {
+  padding: 40px 50px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  background: #fafafa;
+}
+
+.hero-title {
+  grid-column: 1 / -1;
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.hero-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  transition: 0.3s ease;
+  text-align: center;
+}
+
+.hero-card:hover {
+  transform: translateY(-5px);
+}
+
+/* FIXED IMAGE — full visible, no cropping */
+.hero-img {
+  width: 100%;
+  max-height: 300px;   /* allows tall images but keeps layout clean */
+  height: auto;        /* removes forced cropping */
+  object-fit: contain; /* shows FULL image */
+  border-radius: 10px;
+  margin-bottom: 15px;
+  background: #fff;    /* prevents weird transparency gaps */
+}
+
+.hero-card h2 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.hero-card p {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 15px;
+}
+
+.hero-card button {
+  background: #d90066;
+  border: none;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.hero-card button:hover {
+  background: #a60050;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .hero-container {
+    grid-template-columns: 1fr;
+    padding: 20px;
+  }
+
+  .hero-img {
+    max-height: 250px;
+  }
+}

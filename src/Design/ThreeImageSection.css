@@ -1,0 +1,142 @@
+.hero-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 70px 8%;
+  background: linear-gradient(90deg, #7b0000, #a00000);
+  color: #fff;
+  position: relative;
+}
+
+/* LEFT SIDE */
+.hero-left {
+  max-width: 550px;
+}
+
+/* SEARCH BAR */
+.search-bar {
+  display: flex;
+  background: #fff;
+  padding: 5px;
+  width: 420px;
+  border-radius: 40px;
+}
+
+.search-bar input {
+  flex: 1;
+  padding: 12px 16px;
+  border: none;
+  outline: none;
+  border-radius: 40px;
+}
+
+.search-bar button {
+  background: #000;
+  color: #fff;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 40px;
+  cursor: pointer;
+}
+
+/* TITLE */
+.hero-title {
+  font-size: 55px;
+  line-height: 1.2;
+  margin-top: 30px;
+}
+
+/* DESCRIPTION */
+.hero-desc {
+  margin-top: 20px;
+  opacity: 0.9;
+  line-height: 1.6;
+}
+
+/* BUTTON */
+.shop-btn {
+  margin-top: 30px;
+  background: #000;
+  padding: 14px 32px;
+  border: none;
+  border-radius: 40px;
+  color: #fff;
+  cursor: pointer;
+}
+
+/* RIGHT SIDE */
+.hero-right {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+/* MAIN IMAGE WRAPPER */
+.lipstick-wrapper {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* MAIN LIPSTICK */
+.lipstick-img {
+  width: 100%;            
+  height: auto;           
+  max-height: 500px;      
+  object-fit: contain;
+  z-index: 1;
+}
+
+
+/* OVERLAY IMAGES */
+.overlay-img {
+  position: absolute;
+  width: 130px;
+  height: 130px;
+  object-fit: cover;
+  border-radius: 18px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.35);
+  z-index: 2;
+}
+
+.overlay-left {
+  left: 200px;
+  top: 90%;                 
+  transform: translateY(-50%);
+  width: 250px;              
+  height: 360px;             
+}
+
+
+/* RIGHT OVERLAY (middle-right) */
+.overlay-right {
+  right: -100px;
+  top: 40%;
+  transform: translateY(-50%);
+  width: 150px;              
+  height: 160px; 
+}
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+  .hero-section {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-right {
+    margin-top: 40px;
+  }
+
+  .overlay-left,
+  .overlay-right {
+    position: static;
+    transform: none;
+    margin: 10px;
+  }
+
+  .lipstick-wrapper {
+    flex-direction: column;
+  }
+}
